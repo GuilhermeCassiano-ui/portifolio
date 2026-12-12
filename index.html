@@ -1,86 +1,157 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- title = o nome que aparece na abinha do navegador. -->
   <title>Guilherme | Portfólio Pessoal</title>
 
+  <!--
+    style = aqui dentro eu escrevo o CSS, que cuida da aparência.
+    O jeito de escrever é sempre: seletor { propriedade: valor; }
+    - seletor = quem vai mudar (body, h1, section...)
+    - propriedade = o que eu quero mudar (color, margin...)
+    - valor = como vai ficar
+  -->
   <style>
-    /* Tira os espaços automáticos do navegador */
+
+    /* O * quer dizer "todos os elementos da página". Aqui eu zero os espaços automáticos do navegador. */
     * {
+      /* margin = margem, o espaço de fora do elemento. Com 0, não tem espaço nenhum. */
       margin: 0;
+
+      /* padding = o espaço de dentro, entre a borda e o conteúdo. Com 0, também não tem. */
       padding: 0;
+
+      /* box-sizing: border-box = a largura já conta a borda e o padding, aí as caixas não estouram. */
       box-sizing: border-box;
     }
 
-    /* Fundo cinza claro e letra da página toda */
+    /* body = o corpo da página inteira. O que eu colocar aqui vale pra página toda. */
     body {
+      /* background-color = cor do fundo. Todo fundo sem cor própria fica com essa. O código com # é a cor (esse é um cinza clarinho). */
       background-color: #f3f4f5;
+
+      /* color = cor da letra. Todo texto sem cor própria fica com essa. */
       color: #3a3f45;
+
+      /* font-family = o tipo de letra. Todo texto sem fonte própria fica Arial. */
       font-family: Arial, sans-serif;
+
+      /* font-size = tamanho da letra. px quer dizer pixels. */
       font-size: 18px;
+
+      /* line-height = o espaço entre as linhas do texto. 1.8 deixa mais fácil de ler. */
       line-height: 1.8;
     }
 
-    /* Parte de cima, azul claro */
+    /* header = o cabeçalho, a parte de cima da página. */
     header {
+      /* azul claro no fundo (mesma ideia do background-color de cima). */
       background-color: #cfe0ee;
+
+      /* border-bottom = borda só de baixo. Escrevo três coisas: grossura, estilo (solid = linha lisa) e cor. */
       border-bottom: 4px solid #9ec1de;
+
+      /* padding com dois valores: o primeiro é cima e baixo (60px), o segundo é os lados (24px). */
       padding: 60px 24px;
+
+      /* text-align = alinhamento do texto. center deixa no meio. */
       text-align: center;
     }
 
+    /* h1 = o título principal, o nome. */
     h1 {
+      /* cor da letra do título. */
       color: #2e3a46;
+
+      /* font-size com rem: 1rem é o tamanho normal, então 3rem é 3 vezes maior. */
       font-size: 3rem;
     }
 
+    /* header p = só o parágrafo que está dentro do header, pra não mudar os outros parágrafos. */
     header p {
       color: #4f6578;
     }
 
-    /* Conteúdo do meio, centralizado */
+    /* main = a parte principal da página, onde ficam as caixas. */
     main {
+      /* max-width = largura máxima. No computador o conteúdo não passa de 800px, pra não ficar esticado. */
       max-width: 800px;
+
+      /* margin: 0 auto = 0 em cima e embaixo, e auto nos lados, o que centraliza o conteúdo. */
       margin: 0 auto;
+
+      /* padding de novo: 40px em cima e embaixo, 24px nos lados. */
       padding: 40px 24px;
     }
 
-    /* Caixas brancas */
+    /* section = cada caixa (Sobre mim, Formação...). */
     section {
+      /* fundo branco da caixa. */
       background-color: #ffffff;
+
+      /* border = borda em volta de toda a caixa (grossura, estilo e cor). */
       border: 1px solid #dcdfe2;
+
+      /* border-radius = arredonda os cantinhos. Quanto maior o número, mais redondo. */
       border-radius: 8px;
+
+      /* espaço de dentro da caixa, entre a borda e o texto. Com um valor só, vale pros 4 lados. */
       padding: 28px;
+
+      /* margin-bottom = espaço de fora só embaixo. Separa uma caixa da outra. */
       margin-bottom: 24px;
     }
 
+    /* h2 = os títulos de cada caixa. */
     h2 {
+      /* azul pros títulos. */
       color: #4f7fa8;
+
+      /* um pouco menor que o h1. */
       font-size: 1.5rem;
+
+      /* espaço embaixo do título. */
       margin-bottom: 12px;
     }
 
+    /* p = todos os parágrafos (os textos). */
     p {
+      /* espaço embaixo de cada parágrafo. */
       margin-bottom: 10px;
     }
+
   </style>
 </head>
 
+<!-- body = o que aparece de verdade na tela. -->
 <body>
+
+  <!-- header = o cabeçalho, com o meu nome e o subtítulo. -->
   <header>
+    <!-- h1 = título principal. Só uso um por página. -->
     <h1>Guilherme</h1>
+
+    <!-- p = parágrafo, um texto normal. -->
     <p>Portfólio pessoal</p>
   </header>
 
+  <!-- main = o conteúdo principal da página. -->
   <main>
+
+    <!-- section = uma caixa. Cada assunto do portfólio fica numa section. -->
     <section>
+      <!-- h2 = título da caixa. -->
       <h2>Sobre mim</h2>
       <p>Oi, eu sou o Guilherme, tenho 15 anos e moro em Aracati. Eu gosto muito de jogar futebol.</p>
       <p>Também gosto de tocar teclado e outros instrumentos musicais, tipo violão, mas ainda não sei muita coisa. Eu sou bem de conversar, às vezes.</p>
     </section>
 
+    <!-- As outras caixas são iguais: section, h2 e p. Pra fazer uma nova, copio uma e troco o texto. -->
     <section>
       <h2>Formação</h2>
       <p>Eu estudo na EEEP Elsa Maria Porto Costa Lima e faço o curso de Informática.</p>
@@ -98,6 +169,7 @@
       <p>Meu e-mail é guilherme.silva774@aluno.ce.gov.br.</p>
       <p>Meu Instagram é @_eu.guiilherme.</p>
     </section>
+
   </main>
 </body>
 
